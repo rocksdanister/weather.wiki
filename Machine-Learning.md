@@ -10,15 +10,8 @@ https://github.com/rocksdanister/lively-ml-models/releases
 
 Depending on your Lively setup and the machine learning category the downloaded file needs to extracted to: 
 
-##### Installer
-`C:\Users\<UserName>\AppData\Local\Lively Wallpaper\ML\<ModelName>\`
-
 ##### Microsoft Store
-`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\ML\<ModelName>\`
-
-Where `<ModelName> ` are the following:
-
-Depth wallpaper : `Midas`
+[todo]
 
 Create directory if it does not exist.
 
