@@ -15,7 +15,7 @@ Depending on your Lively setup and the machine learning category the downloaded 
 
 Create directory if it does not exist.
 
-#### Q. How does Depth Wallpaper work, can I modify it?
+#### Q. How does Depth effect work?
 Depth information or Depth Map is generated on the fly when creating the wallpaper. Depth Map shows the distance of object from the camera, in the following example darker region is further away from the camera and brighter near.
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/ab64bf01-d839-4fd7-9896-45f4085eeb4f">
