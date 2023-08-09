@@ -1,0 +1,34 @@
+[App] can leverage Machine Learning(ML) inferencing to create dynamic backgrounds.
+
+## Frequently Asked Questions (FAQ)
+#### Q. Download failed, what do I do?
+First verify that internet is working and try again. The files are hosted on github, some locations or network maybe blocking them.
+
+You can download the files directly from the browser by following the link:
+ 
+https://github.com/rocksdanister/lively-ml-models/releases
+
+Depending on your Lively setup and the machine learning category the downloaded file needs to extracted to: 
+
+##### Installer
+`C:\Users\<UserName>\AppData\Local\Lively Wallpaper\ML\<ModelName>\`
+
+##### Microsoft Store
+`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\ML\<ModelName>\`
+
+Where `<ModelName> ` are the following:
+
+Depth wallpaper : `Midas`
+
+Create directory if it does not exist.
+
+#### Q. How does Depth Wallpaper work, can I modify it?
+Depth information or Depth Map is generated on the fly when creating the wallpaper. Depth Map shows the distance of object from the camera, in the following example darker region is further away from the camera and brighter near.
+
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/ab64bf01-d839-4fd7-9896-45f4085eeb4f">
+
+Based on this information the image pixels are shifted more when closer and less when further away from camera. 
+
+[App] leverages GPU shaders to shift the pixels for performance.
+
+
