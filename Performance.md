@@ -1,3 +1,4 @@
+[App] renders effects using DirectX shaders, the quality can be adjusted in settings.
 
 ## Performance settings
 #### Quality
