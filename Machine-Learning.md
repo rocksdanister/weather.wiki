@@ -1,4 +1,4 @@
-Machine learning is used to generate Depthmap for background.
+Machine learning is used to generate Depthmap for some backgrounds.
 
 ## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
