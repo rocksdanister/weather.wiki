@@ -3,7 +3,7 @@
 * [Building][building]
 * [Performance][perf]
 * [Machine Learning][ml]
-* [FAQ (Frequently Asked Questions)][faq]
+* [Frequently Asked Questions (FAQ)][faq]
 
 [home]: https://github.com/rocksdanister/weather/wiki
 [building]: https://github.com/rocksdanister/weather/wiki/Building
