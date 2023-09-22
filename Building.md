@@ -23,7 +23,7 @@ Add the `csharp\src\Microsoft.ML.OnnxRuntime\bin\Release` to the feed.
 
 Open nuget package manager and update the `Microsoft.ML.OnnxRuntime.Managed` package to the `5.0.0` version we just built.
 
-## NOTE
+## Note
 Documenting the changes made for building in Release with **.NET Native**
 * Modified version of [OnnxRuntime.Managed](https://github.com/tommcdon/onnxruntime/tree/removeRefReturns) package is used without [ref struct return.](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct#passing-structure-type-variables-by-reference)
 
