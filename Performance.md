@@ -1,6 +1,6 @@
 The quality of the DX12 weather effects can be adjusted in settings.
 
-### Performance settings
+## Performance settings
 #### Quality
 All weather effects are run at full resolution of the window.
 #### Performance
