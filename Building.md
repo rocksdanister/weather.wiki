@@ -1,4 +1,4 @@
-Instructions for building the application.
+Developer instructions for building the application.
 
 ## Dependencies
 
