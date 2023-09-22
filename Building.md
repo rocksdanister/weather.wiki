@@ -33,3 +33,9 @@ Documenting the changes made for building in Release with **.NET Native**
 <Assembly Dynamic="Required All" Name="Microsoft.Extensions.Logging"/>
 <Assembly Dynamic="Required All" Name="Microsoft.Extensions.Http"/>
 ```
+
+* (Optional) Reduce CPU usage during build
+```xml
+<IlcParameters>/ExtraNutcArguments:"/d2threadsN"</IlcParameters>
+```
+with N being whatever many cores you want to use (eg. d2threads4 uses 4 cores)
