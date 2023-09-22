@@ -1,17 +1,12 @@
-[App] can leverage Machine Learning(ML) inferencing to create dynamic backgrounds.
+Machine learning is used to generate Depthmap for background.
 
 ## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
 First verify that internet is working and try again. The files are hosted on github, some locations or network maybe blocking them.
 
-You can download the files directly from the browser by following the link:
- 
-https://github.com/rocksdanister/lively-ml-models/releases
+Download [model.onnx](https://github.com/rocksdanister/lively-ml-models/releases/download/v1.0.0.0/model.onnx) file and copy to:
 
-Depending on your Lively setup and the machine learning category the downloaded file needs to extracted to: 
-
-##### Microsoft Store
-[todo]
+`C:\Users\<UserName>\AppData\Local\Packages\12030rocksdanister.LivelyWeather_7fdssb32ynezy\LocalState\ML\Midas`
 
 Create directory if it does not exist.
 
