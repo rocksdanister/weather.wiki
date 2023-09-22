@@ -6,7 +6,7 @@ First verify that internet is working and try again. The files are hosted on git
 
 Download [model.onnx](https://github.com/rocksdanister/lively-ml-models/releases/download/v1.0.0.0/model.onnx) file and copy to:
 
-`C:\Users\<UserName>\AppData\Local\Packages\12030rocksdanister.LivelyWeather_7fdssb32ynezy\LocalState\ML\Midas`
+`%LocalAppData%\Packages\12030rocksdanister.LivelyWeather_7fdssb32ynezy\LocalState\ML\Midas`
 
 Create directory if it does not exist.
 
