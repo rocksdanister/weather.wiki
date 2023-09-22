@@ -1,4 +1,4 @@
-[App] renders effects using DirectX shaders, the quality can be adjusted in settings.
+The quality of the DX12 weather effects can be adjusted in settings.
 
 ## Performance settings
 #### Quality
