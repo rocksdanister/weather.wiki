@@ -1,3 +1,14 @@
+## Patches for .NET Native Build
+* Modified version of OnnxRuntime.Managed package is used.
+
+* In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made:
+```xml
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Options"/>
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Logging"/>
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Http"/>
+```
+
+
 ## Dependencies
 
 [How to add a Feed to Visual Studio](https://github.com/CommunityToolkit/WindowsCommunityToolkit/wiki/Preview-Packages#how-to-add-a-feed-to-visual-studio)
