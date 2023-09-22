@@ -1,14 +1,3 @@
-## Patches for .NET Native
-* Modified version of OnnxRuntime.Managed package is used.
-
-* In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made:
-```xml
-<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Options"/>
-<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Logging"/>
-<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Http"/>
-```
-
-
 ## Dependencies
 
 [How to add a Feed to Visual Studio](https://github.com/CommunityToolkit/WindowsCommunityToolkit/wiki/Preview-Packages#how-to-add-a-feed-to-visual-studio)
@@ -33,3 +22,13 @@ Then from a cmd prompt:
 Add the `csharp\src\Microsoft.ML.OnnxRuntime\bin\Release` to the feed.
 
 Open nuget package manager and update the `Microsoft.ML.OnnxRuntime.Managed` package to the `5.0.0` version we just built.
+
+## [Developer Note] Patches for .NET Native
+* Modified version of OnnxRuntime.Managed package is used.
+
+* In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made:
+```xml
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Options"/>
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Logging"/>
+<Assembly Dynamic="Required All" Name="Microsoft.Extensions.Http"/>
+```
