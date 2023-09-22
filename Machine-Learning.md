@@ -1,6 +1,6 @@
 Machine learning is used to generate Depthmap for some backgrounds.
 
-### Frequently Asked Questions (FAQ)
+## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
 First verify that internet is working and try again. The files are hosted on github, some locations or network maybe blocking them.
 
