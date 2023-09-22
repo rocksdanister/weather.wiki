@@ -17,6 +17,4 @@ Depth information or Depth Map is generated on the fly when creating the wallpap
 
 Based on this information the image pixels are shifted more when closer and less when further away from camera. 
 
-[App] leverages GPU shaders to shift the pixels for performance.
-
 
