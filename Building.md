@@ -1,4 +1,4 @@
-## Patches for .NET Native Build
+## Patches for .NET Native
 * Modified version of OnnxRuntime.Managed package is used.
 
 * In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made:
