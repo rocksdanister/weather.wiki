@@ -1,7 +1,7 @@
 #### Q. I have a feedback/feature request?
 Create a feature request [New issue.](https://github.com/rocksdanister/weather/issues)
 
-#### Q. I found a problem/bug and have to let the developer know?
+#### Q. I found a problem/bug?
 Create a bug report [New issue.](https://github.com/rocksdanister/weather/issues)
 
 #### Q. I have a question?
