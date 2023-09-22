@@ -5,5 +5,5 @@
 * Processor: Intel i3 or equivalent
 * Memory: 4096 MB RAM 
 * Graphics: Intel HD Graphics 4600 or above
-* DirectX: 12 (Animated weather) | 10 or above (Picture only)
+* DirectX: 12 (Animated background) | 10 or above (Static background)
 * Storage: 1GB available space
