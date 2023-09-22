@@ -34,7 +34,7 @@ Documenting the changes made for building in Release with **.NET Native**
 <Assembly Dynamic="Required All" Name="Microsoft.Extensions.Http"/>
 ```
 
-* (Optional) Reduce CPU usage during build
+* (Optional) To reduce CPU usage during build in `Drizzle.UI.UWP/Drizzle.UI.UWP.csproj`
 ```xml
 <IlcParameters>/ExtraNutcArguments:"/d2threadsN"</IlcParameters>
 ```
