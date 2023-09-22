@@ -25,9 +25,9 @@ Open nuget package manager and update the `Microsoft.ML.OnnxRuntime.Managed` pac
 
 ## Patches
 Documenting the changes made for building with .NET Native:
-* Modified version of OnnxRuntime.Managed package is used.
+* Modified version of [OnnxRuntime.Managed](https://github.com/tommcdon/onnxruntime/tree/removeRefReturns) package is used without [ref struct return.](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct#passing-structure-type-variables-by-reference)
 
-* In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made:
+* In `Drizzle.UI.UWP/Properties/Default.rd.xml` the following changes made for [Trimming related issue.](https://github.com/dotnet/runtime/issues/44697)
 ```xml
 <Assembly Dynamic="Required All" Name="Microsoft.Extensions.Options"/>
 <Assembly Dynamic="Required All" Name="Microsoft.Extensions.Logging"/>
