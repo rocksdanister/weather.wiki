@@ -1,5 +1,5 @@
 ## Overview
-* [Getting Started][setup]
+* [Getting Started][home]
 * [Building][building]
 * [Performance][perf]
 * [Machine Learning][ml]
