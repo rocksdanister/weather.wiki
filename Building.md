@@ -26,7 +26,9 @@ Add the `csharp\src\Microsoft.ML.OnnxRuntime\bin\Release` to the feed.
 Open nuget package manager and update the `Microsoft.ML.OnnxRuntime.Managed` package to the `5.0.0` version we just built.
 
 ## XAML Designer Bug
-TODO
+<img width="500" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/0d72516c-90a8-4914-8d19-227568b8ea13">
+
+Visual studio designer hangs and shows busy image, on clicking Cancel select the 2nd option for stability.
 
 ## Note
 Documenting the changes made for building in Release with **[.NET Native](https://learn.microsoft.com/en-us/windows/uwp/dotnet-native/)**
