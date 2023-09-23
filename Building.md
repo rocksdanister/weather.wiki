@@ -32,7 +32,7 @@ Visual studio designer hangs and shows busy message after a few clicks.
 
 On the dialog after Cancel is selected choose the 2nd option for stability.
 
-Don't know the cause, this started happening after I edited WinUI NavView template and added to App.xaml.
+Don't know the cause, this started happening(?) after I edited WinUI NavView template and added to App.xaml.
 
 ## Note
 Documenting the changes made for building in Release with **[.NET Native](https://learn.microsoft.com/en-us/windows/uwp/dotnet-native/)**
