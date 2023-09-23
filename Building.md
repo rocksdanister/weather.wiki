@@ -28,7 +28,9 @@ Open nuget package manager and update the `Microsoft.ML.OnnxRuntime.Managed` pac
 ## XAML Designer Bug
 <img width="500" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/0d72516c-90a8-4914-8d19-227568b8ea13">
 
-Visual studio designer hangs and shows busy message after a few clicks, on the dialog after Cancel is select choose the 2nd option for stability.
+Visual studio designer hangs and shows busy message after a few clicks.
+
+On the dialog after Cancel is selected choose the 2nd option for stability.
 
 This started happening after I edited WinUI NavView template and added to App.xaml.
 
