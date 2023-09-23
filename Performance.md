@@ -9,3 +9,6 @@ Weather effects are run at full window resolution.
 Weather effects are run at lower resolution than the window size based on a scaling factor selected by the developer.
 #### Dynamic
 Weather effects resolution is changed realtime to maintain 60fps.
+
+## Note
+On detecting incompatible hardware setting is locked to Potato.
