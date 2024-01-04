@@ -1,18 +1,9 @@
 Lively Weather supports multiple weather providers, there implementation differences between them as follows:
 
-| Provider | API key | Forecast |  Current | Pollution | UV | Detect/GPS Location | Other |
-|--|--|--|--|--|--|--|--|
-
-#### Open-Meteo
-* Current weather and 7 day forecast.
-* Does not require API key or any user setup.
-
-#### OpenWeatherMap
-* Current weather and 5 day forecast.
-* Supports Detecting location.
-* UV data is unavailable.
-* Some weather effects are unavailable.
-* Require free API key.
+| Provider | API key | Forecast | Pollution | UV | Detect/GPS Location | Other |
+|--|--|--|--|--|--|--|
+|Open-Meteo| Not required | 7 days, 1 hour | Yes | Yes | No | - |
+|OpenWeatherMap| Required | 5 days, 3 hour | Yes | No | Yes | Some weather effects are unavailable. |
 
 Follow these steps to create free API key:
 
