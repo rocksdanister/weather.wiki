@@ -2,8 +2,8 @@ Multiple weather providers are supported, there are implementation differences b
 
 | Provider | API key | Forecast | Pollution | UV | Detect/GPS Location | Other |
 |--|--|--|--|--|--|--|
-|Open-Meteo| Not required | 7 days, 1 hour | Yes (Forecast) | Yes | No | - |
-|OpenWeatherMap| Required | 5 days, 3 hour | Yes (Current) | No | Yes | Some weather effects are unavailable. |
+|Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No | - |
+|OpenWeatherMap| Required | 5 days | Yes (Current) | No | Yes | Some weather effects are unavailable. |
 
 Follow these steps to create free API key:
 
