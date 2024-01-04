@@ -7,6 +7,11 @@ Create a bug report [New issue.](https://github.com/rocksdanister/weather/issues
 #### Q. I have a question?
 Create a [New discussion.](https://github.com/rocksdanister/weather/discussions)
 
+#### Q. What is an API key being asked for weather provider?
+<img width="474" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/226394a0-fb2f-4909-98bd-6a2fc8cbbd34">
+
+[Click here](https://github.com/rocksdanister/weather/wiki/Weather-Sources) to learn more.
+
 #### Q. Where is the Detect location feature?
 Detect location feature is only available with some weather providers, when available an icon will appear top-right.
 
