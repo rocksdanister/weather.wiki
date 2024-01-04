@@ -9,4 +9,6 @@ Follow these steps to create free API key:
 
 https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
+<img width="474" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/226394a0-fb2f-4909-98bd-6a2fc8cbbd34">
+
 API key can take a day or two to activate, if it does not work immediately try again later.
