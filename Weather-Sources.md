@@ -1,6 +1,6 @@
 Multiple weather providers are supported, there are implementation differences between them as follows:
 
-| Provider | API key | Forecast | Pollution | UV | Detect/GPS Location | Other |
+| Provider | API key | Forecast | Pollution | UV | GPS/Detect Location | Other |
 |--|--|--|--|--|--|--|
 |Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No | - |
 |OpenWeatherMap| Required | 5 days | Yes (Current) | No | Yes | Some weather effects are unavailable. |
