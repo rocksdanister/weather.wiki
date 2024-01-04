@@ -12,7 +12,7 @@ Create a [New discussion.](https://github.com/rocksdanister/weather/discussions)
 
 [Click here](https://github.com/rocksdanister/weather/wiki/Weather-Sources) to learn more.
 
-#### Q. Where is the Detect location feature?
+#### Q. Where is the GPS/Detect Location feature?
 Detect location feature is only available with some weather providers, when available an icon will appear top-right.
 
 <img width="214" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/e6a5ac92-1784-42a9-90c0-dc1e2bba091c">
