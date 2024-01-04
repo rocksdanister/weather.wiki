@@ -1,4 +1,4 @@
-Lively Weather supports multiple weather providers, there implementation differences between them as follows:
+Multiple weather providers are supported, there are implementation differences between them as follows:
 
 | Provider | API key | Forecast | Pollution | UV | Detect/GPS Location | Other |
 |--|--|--|--|--|--|--|
