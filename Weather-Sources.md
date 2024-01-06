@@ -11,4 +11,4 @@ Follow these steps to create free API key:
 
 https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
-API key can take a day or two to activate, if it does not work immediately try again later.
+API key can take a day or two to activate, if it does not work immediately (Unauthorized) try again later.
