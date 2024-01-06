@@ -7,7 +7,7 @@ Multiple weather providers are supported, there are implementation differences b
 |Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No | Default provider. |
 |OpenWeatherMap| Required | 5 days | Yes (Current) | No | Yes | Some weather effects are unavailable. |
 
-Follow these steps to create free API key:
+**Follow these steps to create free API key:**
 
 https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
