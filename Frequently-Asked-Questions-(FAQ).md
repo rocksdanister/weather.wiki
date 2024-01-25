@@ -14,6 +14,12 @@ It is used to authenticate, some providers like Open-Meteo does not require it a
 
 [Click here](https://github.com/rocksdanister/weather/wiki/Weather-Sources) to learn more.
 
+#### Q. After entering new API key I am getting `Response status code does not indicate success: 401 (Unauthorized)` error?
+
+<img width="902" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/5da95d42-6698-4351-9ca4-48118ccd3bca">
+
+API key can take a day or two to activate, if it does not work immediately try again later.
+
 #### Q. Where is the GPS/Detect Location feature?
 Detect location feature is only available with some weather providers, when available an icon will appear top-right.
 
