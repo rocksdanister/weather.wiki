@@ -28,4 +28,3 @@ Newly created API key can take a **day or two** to activate, if it does not work
 
   If more than one severe weather is found, the most frequent one is selected and then a point in time for the severe weather is selected and shown.
 - For air quality current hour is selected for current day and worst case for future days.
-- Hourly air quality graph is enabled for OpenWeatherMap.
