@@ -1,3 +1,4 @@
+## Choose your Weather Source
 <img width="474" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/226394a0-fb2f-4909-98bd-6a2fc8cbbd34">
 
 Multiple weather providers are supported, there are implementation differences between them as follows:
@@ -13,8 +14,7 @@ https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
 Newly created API key can take a **day or two** to activate, if it does not work immediately (Unauthorized error) try again later.
 
-## Weather Forecast
-Weather data is presented as follows:
+## How is weather forecast presented?
 - For the current day, current hour weather forecast is shown.
 Depending on the weather provider used the current weather is calculated as follows:
   - Open-meteo the current hour forecast closest to location time is used.
