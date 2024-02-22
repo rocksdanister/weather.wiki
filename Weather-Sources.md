@@ -22,7 +22,8 @@ Depending on the weather provider used the current weather is calculated as foll
 - Enhanced future day forecasts to prioritize displaying the most severe weather conditions.
 Depending on the weather provider used the severe weather is calculated as follows:
   - Open-meteo provides daily severe weather from its response.
-  - OpenWeatherMap severe weather is calculated from hourly forecast [based on these criteria.](https://github.com/rocksdanister/weather/blob/6aaaee5f4f3a929834d8bdfa0bbb16b9a29e1a88/src/Drizzle.Weather/Helpers/WeatherUtil.cs#L113) 
+  - OpenWeatherMap severe weather is calculated from hourly forecast [based on these criteria.](https://github.com/rocksdanister/weather/blob/6aaaee5f4f3a929834d8bdfa0bbb16b9a29e1a88/src/Drizzle.Weather/Helpers/WeatherUtil.cs#L113)
+
   If more than one severe weather is found, the most frequent one is selected.
 
   Once severe weather is found, a point in time for the severe weather is selected and shown.
