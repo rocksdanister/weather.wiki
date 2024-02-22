@@ -34,4 +34,4 @@ Detect location uses Windows location service, make sure it is turned on for Liv
 <img width="669" alt="image" src="https://github.com/rocksdanister/weather/assets/17554161/0a277c0a-783d-4490-b442-08610f0322c4">
 
 #### Q. How is weather forecast presented to the user?
-[Click here to learn.](https://github.com/rocksdanister/weather/wiki/Weather-Sources#how-is-weather-forecast-presented)
+[Click here.](https://github.com/rocksdanister/weather/wiki/Weather-Sources#how-is-weather-forecast-presented)
