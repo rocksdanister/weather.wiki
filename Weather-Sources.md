@@ -24,6 +24,6 @@ Depending on the weather provider used the severe weather is calculated as follo
   - Open-meteo provides daily severe weather from its response.
   - OpenWeatherMap severe weather is calculated from hourly forecast [based on these criteria.](https://github.com/rocksdanister/weather/blob/6aaaee5f4f3a929834d8bdfa0bbb16b9a29e1a88/src/Drizzle.Weather/Helpers/WeatherUtil.cs#L113)
 
-  If more than one severe weather is found, the most frequent one is selected. Once severe weather is found, a point in time for the severe weather is selected and shown.
+  If more than one severe weather is found, the most frequent one is selected and then a point in time for the severe weather is selected and shown.
 - For air quality current hour is selected for current day and worst case for future days.
 - Hourly air quality graph is enabled for OpenWeatherMap.
