@@ -13,7 +13,8 @@ https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
 Newly created API key can take a **day or two** to activate, if it does not work immediately (Unauthorized error) try again later.
 
-## Weather Data
+## Weather Forecast
+Weather data is presented as follows:
 - For the current day, current hour weather forecast is shown.
 Depending on the weather provider used the current weather is calculated as follows:
   - Open-meteo the current hour forecast closest to location time is used.
@@ -22,7 +23,7 @@ Depending on the weather provider used the current weather is calculated as foll
 Depending on the weather provider used the severe weather is calculated as follows:
   - Open-meteo provides daily severe weather from its response.
   - OpenWeatherMap severe weather is calculated from hourly forecast [based on these criteria.](https://github.com/rocksdanister/weather/blob/6aaaee5f4f3a929834d8bdfa0bbb16b9a29e1a88/src/Drizzle.Weather/Helpers/WeatherUtil.cs#L113) 
-If more than one severe weather is found, the most frequent one is selected.
+  If more than one severe weather is found, the most frequent one is selected.
 
   Once severe weather is found, a point in time for the severe weather is selected and shown.
 - For air quality current hour is selected for current day and worst case for future days.
