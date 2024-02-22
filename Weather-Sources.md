@@ -16,11 +16,13 @@ Newly created API key can take a **day or two** to activate, if it does not work
 
 ## How is weather forecast presented?
 - For the current day, current hour weather forecast is shown.
-Depending on the weather provider used the current weather is calculated as follows:
+
+  Depending on the weather provider used the current weather is calculated as follows:
   - Open-meteo the current hour forecast closest to location time is used.
   - OpenWeatherMap current forecast api is used.
 - For future day forecast, priority is given to displaying the most severe weather conditions.
-Depending on the weather provider used the severe weather is calculated as follows:
+
+  Depending on the weather provider used the severe weather is calculated as follows:
   - Open-meteo provides daily severe weather from its response.
   - OpenWeatherMap severe weather is calculated from hourly forecast [based on these criteria.](https://github.com/rocksdanister/weather/blob/6aaaee5f4f3a929834d8bdfa0bbb16b9a29e1a88/src/Drizzle.Weather/Helpers/WeatherUtil.cs#L113)
 
