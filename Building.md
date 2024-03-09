@@ -2,13 +2,6 @@ Developer instructions for building the application.
 
 ## Dependencies
 
-[How to add a Feed to Visual Studio](https://github.com/CommunityToolkit/WindowsCommunityToolkit/wiki/Preview-Packages#how-to-add-a-feed-to-visual-studio)
-
-The following package feeds are required:
-
-#### Toolkit Labs
-https://github.com/CommunityToolkit/WindowsCommunityToolkit/wiki/Preview-Packages#toolkit-labs-
-
 #### OnnxRuntime.Managed
 Install the .NET 6 SDK from https://dotnet.microsoft.com/en-us/download (if not already done so).
 
