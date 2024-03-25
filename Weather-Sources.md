@@ -12,7 +12,7 @@ Multiple weather providers are supported, there are implementation differences b
 
 https://www.educative.io/answers/how-to-get-the-openweather-api-key
 
-Newly created API key can take a **day or two** to activate, if it does not work immediately (Unauthorized error) try again later.
+**Newly created API key can take a day or two to activate, if it does not work immediately (Unauthorized error) try again later.**
 
 ## How is weather forecast presented in the app?
 - For the current day, current hour weather forecast is shown.
