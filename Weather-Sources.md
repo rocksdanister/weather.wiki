@@ -7,6 +7,7 @@ Multiple weather providers are supported, there are implementation differences b
 |--|--|--|--|--|--|--|
 |Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No | Default provider. |
 |OpenWeatherMap| Required | 5 days | Yes (Current) | No | Yes | Some weather effects are unavailable. |
+|Qweather      |          |        |               |    |     |                                       |
 
 Follow these steps to create a free OpenWeatherMap API key:
 
