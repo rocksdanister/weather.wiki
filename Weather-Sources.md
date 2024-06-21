@@ -3,11 +3,11 @@
 
 Multiple weather providers are supported, there are implementation differences between them as follows:
 
-| Provider | API key | Forecast | Pollution | UV | GPS/Detect Location | Other |
+| Provider     | API key  | Forecast | Pollution | UV | GPS/Detect Location | Other |
 |--|--|--|--|--|--|--|
-|Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No | Default provider. |
-|OpenWeatherMap| Required | 5 days | Yes (Current) | No | Yes | Some weather effects are unavailable. |
-|Qweather      |          |        |               |    |     |                                       |
+|Open-Meteo| Not required | 7 days | Yes (Forecast) | Yes | No  | Default provider.                     |
+|OpenWeatherMap| Required | 5 days | Yes (Current)  | No  | Yes | Some weather effects are unavailable. |
+|Qweather      | Required | 7 days | Yes            | Yes | No  | Primarily for Chinese users.          |
 
 Follow these steps to create a free OpenWeatherMap API key:
 
