@@ -1,4 +1,4 @@
-Developer instructions for building the application.
+Developer instructions for building the Windows version of the application.
 
 ## Dependencies
 
