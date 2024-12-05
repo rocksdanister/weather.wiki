@@ -5,7 +5,7 @@ Developer instructions for building the application.
 #### OnnxRuntime.Managed
 The following steps are only required for publishing the application.
 
-[Add the PackageReference for local package.](https://github.com/rocksdanister/weather/blob/c9a768801ebe886a6cc4d5deaf9a3e24bda8f6ec/src/Drizzle.ML/Drizzle.ML.csproj#L12)
+[Add the PackageReference for local package while removing official.](https://github.com/rocksdanister/weather/blob/c9a768801ebe886a6cc4d5deaf9a3e24bda8f6ec/src/Drizzle.ML/Drizzle.ML.csproj#L12)
 
 Install the .NET 6 SDK from https://dotnet.microsoft.com/en-us/download (if not already done so).
 
