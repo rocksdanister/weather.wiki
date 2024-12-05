@@ -10,4 +10,4 @@ If you encounter rendering issues, turn off animations by navigating to Settings
 Substituted with the "Clear Sky" effect.
 - Differences in animations, transitions and effects.
 
-Full changes https://github.com/rocksdanister/weather/pull/85
+Full changes: https://github.com/rocksdanister/weather/pull/85
