@@ -1,7 +1,10 @@
 ## Windows
+100% native UWP application.
 
 ## Linux
-Similar functionality to Windows version but with some performance and visual differences:
+Avalonia framework is used to deliver a consistent user interface across different operating systems.
+
+Some limitations and differences compared to Windows:
 - Performance optimization is pending. 
 "Performance" and "Dynamic" quality setting are not available.
 - Graphics card API detection is not implemented. 
@@ -11,3 +14,6 @@ Substituted with the "Clear Sky" effect.
 - Differences in animations, transitions and effects.
 
 Full changes: https://github.com/rocksdanister/weather/pull/85
+
+#### Note
+This is **Early Preview** release.
