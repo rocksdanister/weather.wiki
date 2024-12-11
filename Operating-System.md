@@ -1,5 +1,5 @@
-## Windows
-100% native UWP application.
+## Microsoft Windows
+100% native Windows UWP application powered by DirectX.
 
 ## Linux
 Avalonia framework is used to deliver a consistent user interface across different operating systems.
