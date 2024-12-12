@@ -8,7 +8,7 @@ On detecting older hardware the quality is set to this mode by default, this can
 #### Quality
 Weather effects are run at full window resolution (if possible.)
 #### Performance
-Weather effects are run at lower resolution than the window size based on a scaling factor and frame-rate cap selected by the developer.
+Weather effects are run at lower resolution than the window size based on a scaling factor and frame-rate cap configured by the developer.
 #### Dynamic
 Weather effects resolution is changed realtime to maintain 60fps.
 
