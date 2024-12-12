@@ -18,7 +18,7 @@ Uses HLSL compute shaders for rendering, require DirectX 12 compatible GPU.
 
 #### D2D1
 Uses Direct2D Pixel Shaders, highly optimized and **recommended** setting - offers up to 50% or more efficiency increase and reduces spikes in GPU resource usage, resulting in a quieter and more efficient system operation.
-> ![Comparison_d2d1_hlsl](https://github.com/user-attachments/assets/2c5cebea-081f-45d6-8835-16bc54afe568)
+> ![Comparison_d2d1_hlsl](https://github.com/user-attachments/assets/d6b2e48b-f1af-47c4-95a0-d20a4239a726)
 RTX 3070, Overcast at Performance quality setting (20% scaling.)
 
 **Note:** GPU usage percentage in Task Manager's Processes tab can be misleading because it depends on the GPU’s clock speed, which varies between modes like idle and performance. In low-power idle mode, the clock speed is greatly reduced, so even light tasks may show high usage. This doesn’t indicate a heavy workload but rather the GPU’s efficient power-saving behavior.
