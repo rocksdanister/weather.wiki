@@ -1,4 +1,4 @@
-Lively Weather effects can be configured as follows.
+Weather effects can be configured in settings.
 
 ## Graphics Renderer
 #### DX12
@@ -10,7 +10,8 @@ Uses Direct2D Pixel Shaders, optimized and **recommended** setting.
 ## Quality settings
 #### Potato 🥔
 Weather effects are turned off and static image is used.
-On detecting older hardware the quality is set to performance by default, this can be changed in settings by the user.
+
+On detecting older hardware the quality is set to this mode by default, this can be changed in settings.
 #### Quality
 Weather effects are run at full window resolution (if possible.)
 #### Performance
@@ -20,4 +21,5 @@ Weather effects resolution is changed realtime to maintain 60fps.
 
 ## FPS
 By default V-Sync is enabled, set the desired frame-rate, lower frame-rate uses less resources but reduces weather effect smoothness.
+
 This setting only affects the weather effect, user interface animation speed is independent and runs at display refresh rate.
