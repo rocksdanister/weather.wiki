@@ -17,8 +17,7 @@ Weather effects resolution is changed realtime to maintain 60fps.
 Uses HLSL compute shaders for rendering, require DirectX 12 compatible GPU.
 
 #### D2D1
-Uses Direct2D Pixel Shaders, optimized and **recommended** setting.
-
+Uses Direct2D Pixel Shaders, highly optimized and **recommended** setting - offers up to 50% or more efficiency increase and reduces spikes in GPU resource usage, resulting in a quieter and more efficient system operation.
 > ![Comparison_d2d1_hlsl](https://github.com/user-attachments/assets/2c5cebea-081f-45d6-8835-16bc54afe568)
 RTX 3070, Overcast at Performance quality setting (20% scaling.)
 
