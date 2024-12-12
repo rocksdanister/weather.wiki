@@ -21,7 +21,6 @@ Uses Direct2D Pixel Shaders, optimized and **recommended** setting.
 
 > ![Comparison_d2d1_hlsl](https://github.com/user-attachments/assets/2c5cebea-081f-45d6-8835-16bc54afe568)
 RTX 3070, Overcast at Performance quality setting (20% scaling.)
-Notice the overall reduction in the clock speed, usage and TDP.
 
 **Note:** GPU usage percentage in Task Manager's Processes tab can be misleading because it depends on the GPU’s clock speed, which varies between modes like idle and performance. In low-power idle mode, the clock speed is greatly reduced, so even light tasks may show high usage. This doesn’t indicate a heavy workload but rather the GPU’s efficient power-saving behavior.
 
